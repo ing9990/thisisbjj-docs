@@ -9,6 +9,7 @@ description: 격투기 체육관 관장님을 위한 주짓주짓 매니저 이�
 
 * [매니저 웹 열기](https://manager.thisisbjj.com)
 * [iPhone 앱 받기](https://apps.apple.com/kr/app/id6759941989)
+* Android 앱은 베타 테스트 중이에요. [베타 그룹에 가입](https://groups.google.com/g/jujit-manager-beta)한 다음 [테스터로 참여](https://play.google.com/apps/testing/com.ing9990.thisisbjj)하면 Play 스토어에서 받을 수 있어요.
 
 ## 무엇을 하고 싶으세요?
 

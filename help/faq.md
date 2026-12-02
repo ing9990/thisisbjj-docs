@@ -47,7 +47,7 @@ description: 요금, 회원 앱, 알림톡, 체육관 등록, 계약서, 출석�
 
 ### 휴대폰에서도 쓸 수 있나요?
 
-네. 휴대폰 브라우저나 iPhone 앱으로 써요. [웹과 iPhone 앱](../getting-started/web-and-app.md)
+네. 휴대폰 브라우저나 iPhone 앱으로 써요. Android 앱은 베타 테스트 중이라 참여 신청을 하면 받을 수 있어요. [웹과 iPhone 앱](../getting-started/web-and-app.md)
 
 ## 체육관 등록
 
