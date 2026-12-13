@@ -8,8 +8,7 @@ description: 매니저 웹과 iPhone 앱은 같은 체육관을 함께 관리해
 같은 계정으로 로그인하면 웹과 앱에 같은 체육관이 보이고, 고친 내용도 바로 반영돼요.
 
 * 웹: [manager.thisisbjj.com](https://manager.thisisbjj.com)
-* iPhone 앱: [App Store에서 주짓주짓 매니저 받기](https://apps.apple.com/kr/app/id6759941989)
-* Android 앱: 베타 테스트 중이에요. [베타 그룹에 가입](https://groups.google.com/g/jujit-manager-beta)한 다음 [테스터로 참여](https://play.google.com/apps/testing/com.ing9990.thisisbjj)하면 Play 스토어에서 받을 수 있어요.
+* 앱: [manager.thisisbjj.com/links/app](https://manager.thisisbjj.com/links/app). 휴대폰에서 열면 그 휴대폰에 맞는 스토어로 안내해요.
 
 ## 매니저 앱
 
