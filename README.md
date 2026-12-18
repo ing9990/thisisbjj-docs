@@ -8,8 +8,7 @@ description: 격투기 체육관 관장님을 위한 주짓주짓 매니저 이�
 체육관을 등록하면 주짓주짓 앱 근처 찾기에 보이고 체험 신청을 받아요. 회원, 출석, 입관계약서 관리는 **관리 시작하기**를 누르면 열려요.
 
 * [매니저 웹 열기](https://manager.thisisbjj.com)
-* [iPhone 앱 받기](https://apps.apple.com/kr/app/id6759941989)
-* Android 앱은 베타 테스트 중이에요. [베타 그룹에 가입](https://groups.google.com/g/jujit-manager-beta)한 다음 [테스터로 참여](https://play.google.com/apps/testing/com.ing9990.thisisbjj)하면 Play 스토어에서 받을 수 있어요.
+* [매니저 앱 받기](https://manager.thisisbjj.com/links/app). 휴대폰에서 열면 그 휴대폰에 맞는 스토어로 안내해요.
 
 ## 무엇을 하고 싶으세요?
 
@@ -29,7 +28,7 @@ description: 격투기 체육관 관장님을 위한 주짓주짓 매니저 이�
 {% step %}
 ### [체육관 등록하기](getting-started/gym-registration.md)
 
-종목, 이름, 주소를 넣으면 근처 찾기에 바로 보여요.
+종목, 이름, 주소를 입력하면 근처 찾기에 바로 보여요.
 {% endstep %}
 
 {% step %}

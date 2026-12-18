@@ -27,7 +27,15 @@ description: 체육관 홍보는 계속 무료, 관리 기능은 30일 무료 �
 
 매니저 앱 **☰** 메뉴의 **구독**에서는 상태만 봐요.
 
+{% tabs %}
+{% tab title="PC" %}
+<figure><img src="../.gitbook/assets/web-subscription.webp" alt="구독. 유료 플랜을 쓰고 있어요, 플랜, 이용 기간, 다음 결제일, 자동 결제, 카드 변경, 구독 해지" width="720"></figure>
+{% endtab %}
+
+{% tab title="Mobile" %}
 <figure><img src="../.gitbook/assets/app-subscription.webp" alt="매니저 앱 구독" width="260"><figcaption></figcaption></figure>
+{% endtab %}
+{% endtabs %}
 
 ## 카드 변경과 해지
 

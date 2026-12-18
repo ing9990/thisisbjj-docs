@@ -15,9 +15,13 @@ description: 요금, 회원 앱, 알림톡, 체육관 등록, 계약서, 출석�
 
 아니요. 건수 제한 없이 무료예요. [자동 알림톡](../contracts/auto-messages.md)
 
+### 회원이 알림톡을 받았는지 알 수 있나요?
+
+네. 웹 **알림톡** 메뉴의 **알림톡 내역**에서 회원마다 받음, 문자로 받음, 받지 못함을 봐요. 미성년 회원은 알림마다 본인과 보호자 중 받을 사람을 골라요. [알림톡 내역과 받는 사람](../contracts/alimtalk-history.md)
+
 ### 30일이 지나면 기록이 지워지나요?
 
-아니요. 볼 수는 있고, 고치거나 새로 넣지만 못해요.
+아니요. 볼 수는 있고, 고치거나 새로 등록하지만 못해요.
 
 ### 카드를 등록해야 30일 무료를 쓸 수 있나요?
 
@@ -35,7 +39,7 @@ description: 요금, 회원 앱, 알림톡, 체육관 등록, 계약서, 출석�
 
 ### 쓰던 회원 명단은 어떻게 옮기나요?
 
-엑셀이나 CSV를 그대로 올리면 운영팀이 넣어 드려요. [회원 옮기기](../getting-started/import-members.md)
+엑셀이나 CSV를 그대로 올리면 운영팀이 등록해 드려요. [회원 옮기기](../getting-started/import-members.md)
 
 ### 회비도 매니저에서 받나요?
 
@@ -43,11 +47,11 @@ description: 요금, 회원 앱, 알림톡, 체육관 등록, 계약서, 출석�
 
 ### 여러 명의 띠를 한 번에 바꾸려면요?
 
-[주짓수 승급식](../disciplines/bjj-ceremonies.md)이나 [태권도 승급식](../disciplines/tkd-ceremonies.md)을 써요.
+[주짓수 승급식](../disciplines/bjj-ceremonies.md)이나 [태권도와 유도 승급식](../disciplines/tkd-ceremonies.md)을 써요.
 
 ### 휴대폰에서도 쓸 수 있나요?
 
-네. 휴대폰 브라우저나 iPhone 앱으로 써요. Android 앱은 베타 테스트 중이라 참여 신청을 하면 받을 수 있어요. [웹과 iPhone 앱](../getting-started/web-and-app.md)
+네. 휴대폰 브라우저나 매니저 앱으로 써요. 앱은 휴대폰에서 [manager.thisisbjj.com/links/app](https://manager.thisisbjj.com/links/app)을 열면 받을 수 있어요. [웹과 매니저 앱](../getting-started/web-and-app.md)
 
 ## 체육관 등록
 
@@ -57,7 +61,7 @@ description: 요금, 회원 앱, 알림톡, 체육관 등록, 계약서, 출석�
 
 ### 다른 사람이 우리 체육관을 먼저 등록했어요.
 
-**제 체육관이에요**를 눌러 사업자 정보를 넣어요. [체육관 등록](../getting-started/gym-registration.md)
+**제 체육관이에요**를 눌러 사업자 정보를 입력해요. [체육관 등록](../getting-started/gym-registration.md)
 
 ### 체육관을 여러 개 만들 수 있나요?
 
@@ -65,13 +69,13 @@ description: 요금, 회원 앱, 알림톡, 체육관 등록, 계약서, 출석�
 
 ### 체험 신청이 안 들어와요.
 
-매니저 앱 **문의·체험** 탭의 **준비**에서 빠진 것을 확인해요. [체험 수업 받기](../new-members/trial-classes.md)
+웹 **문의·체험** 화면이나 매니저 앱 **문의·체험** 탭의 **준비**에서 빠진 것을 확인해요. [체험 수업 받기](../new-members/trial-classes.md)
 
 ## 계약서와 출석
 
 ### 미성년자도 계약할 수 있나요?
 
-네. 서명할 때 보호자 정보를 넣어요. [회원이 서명하는 과정](../contracts/signing-flow.md)
+네. 서명할 때 보호자 정보를 입력해요. [회원이 서명하는 과정](../contracts/signing-flow.md)
 
 ### 회원이 서명한 계약서를 다시 보고 싶어 해요.
 
@@ -87,7 +91,7 @@ description: 요금, 회원 앱, 알림톡, 체육관 등록, 계약서, 출석�
 
 ### 학부모님께 등원 알림을 보내고 싶어요.
 
-회원 상세에 **보호자 연락처**를 넣으면 출석할 때 알림톡이 가요. [**키즈 등·하원**](../attendance/kids.md)
+회원 상세에 **보호자 연락처**를 입력하면 출석할 때 알림톡이 가요. [**키즈 등·하원**](../attendance/kids.md)
 
 ***
 
