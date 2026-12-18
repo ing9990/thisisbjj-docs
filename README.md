@@ -28,7 +28,7 @@ description: 격투기 체육관 관장님을 위한 주짓주짓 매니저 이�
 {% step %}
 ### [체육관 등록하기](getting-started/gym-registration.md)
 
-종목, 이름, 주소를 넣으면 근처 찾기에 바로 보여요.
+종목, 이름, 주소를 입력하면 근처 찾기에 바로 보여요.
 {% endstep %}
 
 {% step %}

@@ -7,14 +7,22 @@ description: 주짓주짓 앱에서 들어온 체험 신청을 확정하거나 �
 
 체험 신청이 오면 수업 시작 전까지 확정하거나 거절해요. 매니저 앱 **문의·체험** 탭에 모이고, 관리 시작 전에도 무료예요.
 
+{% tabs %}
+{% tab title="PC" %}
+<figure><img src="../.gitbook/assets/web-trial-bookings.webp" alt="문의·체험. 체험 준비 목록, 이번 달 흐름 조회 문의 체험 신청 등록" width="720"></figure>
+{% endtab %}
+
+{% tab title="Mobile" %}
 <figure><img src="../.gitbook/assets/app-inquiries-tab.webp" alt="매니저 앱 문의·체험 탭" width="260"><figcaption></figcaption></figure>
+{% endtab %}
+{% endtabs %}
 
 ## 이렇게 해요
 
 1. **답할 체험 신청**에서 **확정**이나 **거절**을 눌러요.
 2. 거절하면 사유를 골라요. 사유는 신청한 사람에게 그대로 가요.
 3. 수업이 끝나면 **왔어요**나 **안 왔어요**를 눌러요. 7일 안에 표시해요.
-4. 등록했다면 **등록했어요**를 누르고 **회원으로 등록**으로 이어서 넣어요.
+4. 등록했다면 **등록했어요**를 누르고 **회원으로 등록**으로 이어서 등록해요.
 
 {% hint style="warning" %}
 수업 시작 전까지 답하지 않으면 신청이 자동으로 닫혀요.

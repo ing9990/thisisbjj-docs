@@ -13,7 +13,15 @@ description: 체육관 페이지에 운동 사진, 시설 사진, 소개 이미�
 2. **올리기**를 눌러 사진을 고르고 자를 부분을 맞춰요.
 3. 회원 공개 동의 확인에 체크하고 **올리기**를 눌러요.
 
+{% tabs %}
+{% tab title="PC" %}
+<figure><img src="../.gitbook/assets/web-gym-photos.webp" alt="체육관 사진. 사진 올리기, 사진과 시설·소개 이미지 탭" width="720"></figure>
+{% endtab %}
+
+{% tab title="Mobile" %}
 <figure><img src="../.gitbook/assets/app-photos.webp" alt="매니저 앱 사진 목록" width="260"><figcaption></figcaption></figure>
+{% endtab %}
+{% endtabs %}
 
 사진을 누르면 **대표로 올리기**, **다시 자르기**, **지우기** 같은 메뉴가 나와요. 대표는 3장까지이고 끌어서 순서를 바꿔요.
 
@@ -25,7 +33,7 @@ description: 체육관 페이지에 운동 사진, 시설 사진, 소개 이미�
 | 시설 사진 | 20장, 사진마다 이름표 | 시설 |
 | 소개 이미지 | 10장, 세로 6000px까지 | 시설 |
 
-로고는 **체육관 설정**의 **체육관 정보**에서 넣고, 1번 사진 위에 보여요.
+로고는 **설정**의 **체육관 정보**에서 올리고, 1번 사진 위에 보여요.
 
 {% hint style="warning" %}
 회원 얼굴이 나온 사진은 꼭 동의를 받고 올려 주세요.
